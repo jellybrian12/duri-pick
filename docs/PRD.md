@@ -47,7 +47,7 @@
 
 ## 기술과 구현 범위
 
-재성님이 JavaScript·React 클라이언트를 직접 구현하고, CSS는 요청한 부분을 지원한다. 서버와 DB는 Express·PostgreSQL·Prisma로 설계한다. 로컬 PostgreSQL은 Docker 사용을 우선 검토하고 서버 의존성과 분리한다. API와 DB 설계, 시드, 마이그레이션, 서버 구현과 검증은 지원을 받을 범위다.
+재성님이 JavaScript·React 클라이언트를 직접 구현하고, 화면 스타일링에는 Tailwind CSS v4를 사용한다. Tailwind CSS는 `@tailwindcss/vite` 플러그인으로 Vite 빌드에 통합하며, 스타일링은 요청한 부분을 지원한다. 서버와 DB는 Express·PostgreSQL·Prisma로 설계한다. 로컬 PostgreSQL은 Docker 사용을 우선 검토하고 서버 의존성과 분리한다. API와 DB 설계, 시드, 마이그레이션, 서버 구현과 검증은 지원을 받을 범위다.
 
 구현 순서는 기간을 고정하지 않고 단계별로 관리한다. 주 5일·하루 4~5시간은 가용 시간의 참고치다.
 
