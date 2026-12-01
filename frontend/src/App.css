@@ -1,0 +1,246 @@
+.place-panel {
+  --brand: #d8212b;
+  --tint: #ffe8e8;
+  --line: #d6d1cc;
+  --raised-surface: #f5f3f1;
+  max-width: 1480px;
+  margin: 0.75rem auto;
+  padding: 0 clamp(1rem, 4vw, 2rem) 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: #eeecea;
+  box-shadow: 0 2px 5px #16161612;
+}
+
+.site-header,
+.site-nav,
+.place-filters,
+.mood-options,
+.place-labels,
+.place-tags,
+.map-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-header {
+  gap: 0.75rem clamp(1rem, 6vw, 5rem);
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.site-brand {
+  color: var(--brand);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.site-nav {
+  gap: 1.25rem;
+  font-weight: 650;
+}
+
+.site-nav a,
+.mood-options span,
+.place-filters select,
+.back-link {
+  padding: 0.2rem 0.8rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+}
+
+.site-nav [aria-current],
+.mood-options .active-pill,
+.place-search button {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: #fff;
+}
+
+.place-content {
+  padding-top: 0.75rem;
+}
+
+.place-search {
+  display: flex;
+  max-width: 52rem;
+  margin: 1rem auto;
+  border: 1px solid var(--brand);
+  border-radius: 999px;
+  background: var(--raised-surface);
+}
+
+.place-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.45rem 1rem;
+  border-radius: 999px 0 0 999px;
+}
+
+.place-search button {
+  padding: 0.45rem 1.25rem;
+  border-radius: 0 999px 999px 0;
+}
+
+.place-filters {
+  gap: 0.6rem 1.4rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.place-filters select {
+  margin-left: 0.25rem;
+  border-color: #f6b7ba;
+  color: inherit;
+  opacity: 1;
+}
+
+.mood-options span {
+  border-color: var(--line);
+}
+
+.results-heading {
+  margin: 0.75rem 0;
+  font-weight: 750;
+}
+
+.place-grid,
+.place-detail {
+  display: grid;
+  gap: 1rem;
+}
+
+.place-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.place-card {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--raised-surface);
+}
+
+.place-card a {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.place-card a:hover,
+.place-card a:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.photo-placeholder {
+  background: #eee9e5;
+}
+
+.card-photo {
+  aspect-ratio: 2 / 1;
+  border-radius: 0.7rem 0.7rem 0 0;
+}
+
+.card-content,
+.place-info {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.card-content {
+  padding: 0.65rem 0.85rem 0.85rem;
+}
+
+.card-content h2 {
+  font-size: 1rem;
+  font-weight: 750;
+}
+
+.place-labels span,
+.place-tags li {
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  background: var(--tint);
+  font-size: 0.8rem;
+}
+
+.place-labels span {
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.place-address {
+  color: #4b4d55;
+  font-size: 0.8125rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 0.65rem;
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.place-detail {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 2fr);
+  gap: clamp(1rem, 4vw, 2.25rem);
+  align-items: start;
+}
+
+.detail-photo {
+  aspect-ratio: 16 / 9;
+  border-radius: 0.75rem;
+}
+
+.place-info h1 {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.map-buttons button {
+  flex: 1 0 7rem;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #008b36;
+  border-radius: 0.5rem;
+}
+
+.map-buttons button + button {
+  border-color: #d79900;
+}
+
+.nearby-places {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.nearby-places h2 {
+  font-weight: 700;
+}
+
+.nearby-places small {
+  font-weight: 400;
+}
+
+@media (max-width: 48rem) {
+  .place-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .place-detail {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 32rem) {
+  .place-grid {
+    grid-template-columns: 1fr;
+  }
+}
